@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Best Deals</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#0f0f0f,#1a1a1a);
+  color:white;
+  padding:30px;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+/* TOP */
+.top{
+  background: rgba(255,255,255,0.05);
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:30px;
+}
+
+.top h1{
+  font-size:40px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  background: rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  transition:0.3s;
+  position:relative;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* BADGE */
+.badge{
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:red;
+  padding:5px 10px;
+  border-radius:10px;
+  font-size:12px;
+}
+
+/* IMAGE */
+.card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+/* TEXT */
+.price{
+  margin-top:5px;
+}
+
+.old{
+  text-decoration:line-through;
+  color:#888;
+  margin-right:5px;
+}
+
+.new{
+  color:#00ffcc;
+}
+
+/* BUTTON */
+.btn{
+  display:block;
+  text-align:center;
+  margin-top:10px;
+  padding:10px;
+  background:white;
+  color:black;
+  text-decoration:none;
+  border-radius:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- TOP -->
+<div class="top">
+  <h1>🔥 Best Deals Right Now</h1>
+  <p>Grab these limited-time offers before they expire.</p>
+</div>
+
+<!-- GRID -->
+<div class="grid">
+
+  <!-- DEAL 1 -->
+  <div class="card">
+    <div class="badge">-30%</div>
+    <img src="https://via.placeholder.com/300x200">
+    <h3>🎧 Wireless Headphones</h3>
+    <p class="price"><span class="old">₹2999</span> <span class="new">₹1999</span></p>
+    <a href="https://amazon.in" class="btn">Grab Deal</a>
+  </div>
+
+  <!-- DEAL 2 -->
+  <div class="card">
+    <div class="badge">-25%</div>
+    <img src="https://via.placeholder.com/300x200">
+    <h3>💡 LED Study Lamp</h3>
+    <p class="price"><span class="old">₹1500</span> <span class="new">₹1125</span></p>
+    <a href="https://amazon.in" class="btn">Grab Deal</a>
+  </div>
+
+  <!-- DEAL 3 -->
+  <div class="card">
+    <div class="badge">-20%</div>
+    <img src="https://via.placeholder.com/300x200">
+    <h3>📱 Smartphone</h3>
+    <p class="price"><span class="old">₹20000</span> <span class="new">₹16000</span></p>
+    <a href="https://amazon.in" class="btn">Grab Deal</a>
+  </div>
+
+</div>
+
+</div>
+
+</body>
+</html>

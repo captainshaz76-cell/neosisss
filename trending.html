@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Neosis</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#0f0f0f,#1a1a1a);
+  color:white;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 50px;
+  background: rgba(255,255,255,0.05);
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:50px;
+}
+
+.hero p{
+  color:#aaa;
+  margin-top:10px;
+}
+
+/* SECTION */
+.section{
+  padding:40px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  background: rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 20px;
+  background:white;
+  color:black;
+  text-decoration:none;
+  border-radius:20px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+  border-top:1px solid rgba(255,255,255,0.1);
+  color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>NEOSIS</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="trending.html">Trending</a></li>
+    <li><a href="deals.html">Deals</a></li>
+    <li><a href="tips.html">Tips</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Smart Information Hub</h1>
+  <p>Discover. Compare. Choose smarter.</p>
+</div>
+
+<!-- TRENDING SECTION -->
+<div class="section">
+  <h2>🔥 Trending Now</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200">
+      <h3>🎧 Headphones</h3>
+      <p>Best picks for music and gaming.</p>
+      <a href="headphones.html" class="btn">View</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200">
+      <h3>📱 Smartphones</h3>
+      <p>Latest phones and comparisons.</p>
+      <a href="phone.html" class="btn">Explore</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200">
+      <h3>💡 Study Lamps</h3>
+      <p>Improve your setup.</p>
+      <a href="lamp.html" class="btn">View</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- DEALS SECTION -->
+<div class="section">
+  <h2>💰 Best Deals</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>🎧 Headphones Deal</h3>
+      <p>Up to 30% off right now.</p>
+      <a href="deals.html" class="btn">Grab</a>
+    </div>
+
+    <div class="card">
+      <h3>📱 Phone Offers</h3>
+      <p>Latest discounts available.</p>
+      <a href="deals.html" class="btn">Check</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- TIPS SECTION -->
+<div class="section">
+  <h2>🧠 Buying Tips</h2>
+  <p style="color:#bbb;">
+    Learn how to choose the right products, avoid scams, and save money.
+    Our guides help you make smarter decisions every time.
+  </p>
+  <a href="tips.html" class="btn">Read Tips</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Neosis. All rights reserved.</p>
+  <p>Made by Shazar Kumte</p>
+</footer>
+
+</body>
+</html>
